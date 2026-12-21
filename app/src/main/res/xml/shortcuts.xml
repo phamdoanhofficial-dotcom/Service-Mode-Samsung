@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="service_mode"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile"
+        android:shortcutShortLabel="@string/tile_service"
+        android:shortcutLongLabel="@string/tile_service">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.example.servicemodequick"
+            android:targetClass="com.example.servicemodequick.LaunchActivity">
+            <extra android:name="code" android:value="*#0011#" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="band_lock"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile"
+        android:shortcutShortLabel="@string/tile_band"
+        android:shortcutLongLabel="@string/tile_band">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.example.servicemodequick"
+            android:targetClass="com.example.servicemodequick.LaunchActivity">
+            <extra android:name="code" android:value="*#2263#" />
+        </intent>
+    </shortcut>
+</shortcuts>
